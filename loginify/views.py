@@ -2,19 +2,11 @@ from django.http import HttpResponse, JsonResponse, HttpResponseRedirect
 from django.shortcuts import render, redirect, get_object_or_404
 from django.urls import reverse
 from django.views.decorators.http import require_http_methods
-<<<<<<< HEAD
 from django.views.decorators.csrf import csrf_exempt
-=======
-from django.views.decorators.csrf import csrf_exempt 
->>>>>>> debf6c04ad98c7617a23c439c5a793407960cb5f
 
 from .models import UserDetails
 
 def home(request):
-<<<<<<< HEAD
-=======
-
->>>>>>> debf6c04ad98c7617a23c439c5a793407960cb5f
     return HttpResponse("Hello, world! This is Loginify.")
 
 def success(request):
@@ -30,10 +22,6 @@ def signup_view(request):
         if not username or not email:
             return render(request, "loginify/signup.html", {"error": "Please fill all fields"})
 
-<<<<<<< HEAD
-=======
-    
->>>>>>> debf6c04ad98c7617a23c439c5a793407960cb5f
         if UserDetails.objects.filter(email=email).exists():
             return render(request, "loginify/signup.html", {"error": "Email already taken"})
 
@@ -80,11 +68,7 @@ def api_user_update(request, email):
         updates["username"] = username
     if password is not None:
         user.password = password
-<<<<<<< HEAD
         updates["password"] = "***"
-=======
-        updates["password"] = "***"  
->>>>>>> debf6c04ad98c7617a23c439c5a793407960cb5f
     user.save()
     return JsonResponse({"updated": True, "fields": updates})
 
