@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{% block title %}Login System{% endblock %}</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 2rem; }
+      .card { max-width: 420px; padding: 1.25rem 1.5rem; border: 1px solid #ddd; border-radius: 12px; }
+      label { display:block; margin-top: .75rem; font-weight: 600; }
+      input { width: 100%; padding: .5rem .75rem; margin-top: .25rem; border: 1px solid #bbb; border-radius: 8px; }
+      button { margin-top: 1rem; padding: .6rem 1rem; border-radius: 8px; border: none; background: #2563eb; color: white; cursor:pointer; }
+      .error { color: #b91c1c; margin-top: .5rem; }
+      nav a { margin-right: 1rem; }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="{% url 'home' %}">Home</a>
+      <a href="{% url 'signup' %}">Signup</a>
+      <a href="{% url 'login' %}">Login</a>
+    </nav>
+    <div class="card">
+      {% block content %}{% endblock %}
+    </div>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{% extends "loginify/base.html" %}
+{% block title %}Signup{% endblock %}
+{% block content %}
+<h2>Signup</h2>
+<form method="post">
+  {% csrf_token %}
+  <label>Username</label>
+  <input type="text" name="username" required />
+  <label>Email</label>
+  <input type="email" name="email" required />
+  <label>Password (max 12 chars)</label>
+  <input type="password" name="password" maxlength="12" />
+  <button type="submit">Create Account</button>
+  {% if error %}<div class="error">{{ error }}</div>{% endif %}
+</form>
+{% endblock %}
