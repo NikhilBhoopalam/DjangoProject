@@ -111,15 +111,6 @@ curl -X DELETE "http://127.0.0.1:8000/api/users/alice%40example.com/delete/"
 
 ---
 
-## GitHub Setup
 
-```bash
-git init
-git add .
-git commit -m "Login system: tasks 1-5 completed"
-git branch -M main
-git remote add origin <your-repo-url>
-git push -u origin main
-```
 
 All functionalities were tested locally on macOS and verified through the browser, admin panel, and Postman.
