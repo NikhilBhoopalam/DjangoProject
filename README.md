@@ -80,6 +80,37 @@ curl -X DELETE "http://127.0.0.1:8000/api/users/alice%40example.com/delete/"
 - **Admin Panel:** `/admin` showing UserDetails model
 - **Postman CRUD Responses:** List / Get / Update / Delete
 
+## Screenshots
+
+### Web Application Pages
+
+**Home Page:**
+![Home Page](images/home.png)
+
+**Signup Page:**
+![Signup Form](images/signup.png)
+
+**Login Page:**
+![Login Form](images/login.png)
+
+**Success Page After Login:**
+![Success Page](images/success.png)
+
+### Admin Panel
+
+**Admin Login:**
+![Admin Login](images/admin-login.png)
+
+**Admin Dashboard:**
+![Admin Dashboard](images/admin-dashboard.png)
+
+### API Testing
+
+**GET ll Users:**
+![API Get User](images/api-get-user.png)
+
+---
+
 ## GitHub Setup
 
 ```bash
