@@ -106,7 +106,7 @@ curl -X DELETE "http://127.0.0.1:8000/api/users/alice%40example.com/delete/"
 
 ### API Testing
 
-**GET ll Users:**
+**GET All Users:**
 ![API Get User](images/api-get-user.png)
 
 ---
